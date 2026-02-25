@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CipherLab | Kalkulator Enkripsi-Dekripsi Pro</title>
+  <meta name="description"
+    content="Kalkulator enkripsi dan dekripsi web profesional yang mendukung sandi Vigenere, Affine, Playfair, Hill, dan Enigma." />
+</head>
+
+<body>
+  <div id="app">
+    <header>
+      <h1>CipherLab</h1>
+    </header>
+    <main>
+      <div class="sidebar" id="sidebar">
+        <div class="nav-item active" data-cipher="vigenere">Vigenere Cipher</div>
+        <div class="nav-item" data-cipher="affine">Affine Cipher</div>
+        <div class="nav-item" data-cipher="playfair">Playfair Cipher</div>
+        <div class="nav-item" data-cipher="hill">Hill Cipher</div>
+        <div class="nav-item" data-cipher="enigma">Enigma Machine</div>
+      </div>
+      <div class="content">
+        <div id="cipher-ui">
+          <!-- Dynamic UI goes here -->
+        </div>
+        <div class="output-area">
+          <button class="copy-btn" id="copy-btn">Salin</button>
+          <h3>Hasil</h3>
+          <div id="result-text">Hasil Anda akan muncul di sini...</div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
